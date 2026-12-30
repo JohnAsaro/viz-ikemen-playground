@@ -1,8 +1,10 @@
-# viz-ikemen
+# viz-ikemen-playground
+
+This repository is a proof of concept showing the power of viz-ikemen as a tool, please refer to [this](https://github.com/JohnAsaro/viz-ikemen) repository if you want to actually use the tool.
 
  Viz Ikemen is a tool that can be used to train autonomous agents to play the game Ikemen GO entirely with visual information. Ikemen GO is an open source fighting game built in the GO programming language. Viz Ikemen uses the games "VS" mode as an enviornment to train agents to battle CPU opponents in Ikemen GO. 
 
-This repository is a proof of concept showing the power of viz-ikemen as a tool, please refer to viz-ikemen-clean if you want to actually use the tool, it contains the following:
+The repository contains the following:
 1. viz-ikemen
 2. `./ikemen_wrapper_base.py` a base wrapper for ikemen go that allows for external control of an agent in the enviornment without any dependency on a specific machine learning model 
 3. `./ikemen_random_launch.py` a file that uses the base wrapper to make an agent in the enviornment do random actions 
